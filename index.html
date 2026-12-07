@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXO-ATLAS — Странные миры Вселенной и взгляд на наш дом</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="nebula" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="logo" href="#top">EXO<span>-ATLAS</span></a>
+  <nav>
+    <a href="#worlds">Необычные миры</a>
+    <a href="#earth">Земля сквозь время</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero glass">
+    <h1>Странные миры Вселенной и взгляд на наш дом</h1>
+    <p>Планеты, где идут стеклянные дожди, а недра состоят из алмазов, — и восемь десятилетий снимков, на которых мы впервые увидели собственную Землю со стороны.</p>
+    <div class="cta">
+      <a class="btn" href="#worlds">Смотреть экзопланеты</a>
+      <a class="btn" href="#earth">Эволюция снимков Земли</a>
+    </div>
+  </section>
+
+  <section id="worlds">
+    <h2>Каталог необычных экзопланет</h2>
+    <div class="filters" id="filters" role="group" aria-label="Фильтр по категориям">
+      <button class="btn on" data-f="all">Все</button>
+      <button class="btn" data-f="water">Водные</button>
+      <button class="btn" data-f="hell">Адские</button>
+      <button class="btn" data-f="crystal">Кристальные</button>
+    <button class="btn" data-f="weird">Странные</button>
+    </div>
+    <div id="grid"></div>
+  </section>
+
+  <section id="earth">
+    <h2>Как фотографировали Землю: эволюция снимков</h2>
+    <div class="tl glass">
+      <div>
+        <div class="screen" id="screen" data-era="1946">
+          <div class="view">
+            <div class="moon"></div>
+            <div class="rays"></div>
+            <div class="earth"><i class="shade"></i></div>
+          </div>
+          <div class="grain"></div>
+          <div class="scan"></div>
+          <div class="vig"></div>
+          <span class="hud" id="hudMission">V-2</span>
+          <span class="hud r" id="hudYear">1946</span>
+        </div>
+        <div class="years" id="years" role="group" aria-label="Выбор года"></div>
+      </div>
+      <div class="info">
+        <h3 id="mission"></h3>
+        <p id="text"></p>
+        <ul id="facts"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="glass box" role="dialog" aria-modal="true" aria-labelledby="mName">
+    <button class="close" id="close" aria-label="Закрыть">✕</button>
+    <div class="vis" id="mVis"></div>
+    <h3 id="mName"></h3>
+    <p class="tag" id="mTag"></p>
+    <dl>
+      <div><dt>Температура</dt><dd id="mTemp"></dd></div>
+      <div><dt>Расстояние от Земли</dt><dd id="mDist"></dd></div>
+    </dl>
+    <p id="mText"></p>
+    <h4>Что почувствует человек там</h4>
+    <p id="mFeel"></p>
+  </div>
+</div>
+
+<footer>
+  <h3>Справка об аппаратах</h3>
+  <ul>
+    <li><b>V-2</b> — немецкая баллистическая ракета; в 1946 году американские учёные запускали её с камерами на борту.</li>
+    <li><b>Apollo</b> — лунная программа NASA; экипажи Аполлона-8 и Аполлона-17 сделали самые известные снимки Земли.</li>
+    <li><b>Voyager</b> — два зонда 1977 года; Вояджер-1 стал самым далёким рукотворным объектом.</li>
+    <li><b>Kepler</b> — телескоп NASA (2009–2018), открывший тысячи экзопланет методом транзитов.</li>
+    <li><b>James Webb</b> — инфракрасный телескоп (с 2021 года), изучающий атмосферы далёких миров.</li>
+  </ul>
+  <p class="copy">EXO-ATLAS — научно-популярный проект. Данные округлены.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
